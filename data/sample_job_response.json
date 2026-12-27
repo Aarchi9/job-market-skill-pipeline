@@ -1,0 +1,153 @@
+{
+    "mean": 1650626.47,
+    "count": 14458,
+    "__CLASS__": "Adzuna::API::Response::JobSearchResults",
+    "results": [
+        {
+            "created": "2025-11-25T23:00:33Z",
+            "contract_time": "full_time",
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoibW9KdkROajY4UkdreHJKTDBOVkZPUSIsImkiOiI1NTEzMDQ5OTc2In0.h_1ar95Rrg1qrfnN0ADHoYyy0T1hRUEZu6wLxy6vxLg",
+            "company": {
+                "__CLASS__": "Adzuna::API::Response::Company",
+                "display_name": "EXL"
+            },
+            "title": "Data Engineer-Data engineer-Engineering",
+            "description": "Description Data Engineers design and build data systems and pipelines. Responsibilities include developing data processing workflows, optimizing data storage, and ensuring data accuracy. You will collaborate with data scientists and analysts to meet data requirements and resolve data issues. Strong experience in data engineering and problem-solving skills are required. Responsibilities Design and implement data pipelines, Optimize data processing and storage, Ensure data solutions meet perform\u2026",
+            "latitude": 28.56579,
+            "location": {
+                "area": [
+                    "India",
+                    "Uttar Pradesh",
+                    "Ghaziabad",
+                    "Noida"
+                ],
+                "__CLASS__": "Adzuna::API::Response::Location",
+                "display_name": "Noida, Ghaziabad"
+            },
+            "__CLASS__": "Adzuna::API::Response::Job",
+            "redirect_url": "https://www.adzuna.in/details/5513049976?utm_medium=api&utm_source=09b59c03",
+            "salary_is_predicted": "0",
+            "category": {
+                "__CLASS__": "Adzuna::API::Response::Category",
+                "label": "IT Jobs",
+                "tag": "it-jobs"
+            },
+            "id": "5513049976",
+            "longitude": 77.3225
+        },
+        {
+            "title": "Data Engineer",
+            "description": "Role: Data Engineer Exp: 8-10 years Work Mode: Hybrid PAN India-3 days in week Shift: 11 AM 9 PM We are seeking a highly skilled Data Engineer with 8 years of experience to join our team remotely. The ideal candidate will have expertise in Data Engineering and Data Warehousing, AWS Cloud Technologies, SQL/MySQL, ETL/ELT Development, Data Integration & Data Migration, and Microsoft Azure Technologies. Key Responsibilities:* Develop and support data integration and ETL solutions. Support enterpri\u2026",
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNjAwNzA5MTA1NyIsInMiOiJtb0p2RE5qNjhSR2t4ckpMME5WRk9RIn0.7zkc6XrVhJS49Qu2KfimURqod6WW_kDtcxPuv_BR2Jo",
+            "company": {
+                "display_name": "Cyberidentitysolutions",
+                "__CLASS__": "Adzuna::API::Response::Company"
+            },
+            "salary_min": 1800000,
+            "created": "2026-12-17T00:32:20Z",
+            "id": "6007091057",
+            "redirect_url": "https://www.adzuna.in/details/6007091057?utm_medium=api&utm_source=09b59c03",
+            "category": {
+                "__CLASS__": "Adzuna::API::Response::Category",
+                "tag": "it-jobs",
+                "label": "IT Jobs"
+            },
+            "salary_is_predicted": "0",
+            "salary_max": 1920000,
+            "__CLASS__": "Adzuna::API::Response::Job",
+            "location": {
+                "__CLASS__": "Adzuna::API::Response::Location",
+                "area": [
+                    "India"
+                ],
+                "display_name": "India"
+            }
+        },
+        {
+            "description": "About Irth Solutions Irth Solutions is a leading provider of cloud-based SaaS software for damage prevention, asset integrity, stakeholder engagement and land management, helping energy, utility, telecom, and infrastructure companies protect their critical network infrastructure. With nearly three decades of industry experience, Irth serves customers across North America and continues to expand its platform with new data-driven and AI-powered capabilities. Data Engineer \u2013 Insights (AI/ML) Locat\u2026",
+            "title": "Data Engineer",
+            "company": {
+                "__CLASS__": "Adzuna::API::Response::Company",
+                "display_name": "Irth Solutions"
+            },
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoibW9KdkROajY4UkdreHJKTDBOVkZPUSIsImkiOiI2MDA2MTMwNjgyIn0.dLxfHz-1m9r9h-ggL41qsmmy-9oh3beo8f6ZX3Dhrgg",
+            "contract_time": "full_time",
+            "created": "2026-12-16T15:32:59Z",
+            "id": "6006130682",
+            "salary_is_predicted": "0",
+            "category": {
+                "__CLASS__": "Adzuna::API::Response::Category",
+                "tag": "it-jobs",
+                "label": "IT Jobs"
+            },
+            "redirect_url": "https://www.adzuna.in/details/6006130682?utm_medium=api&utm_source=09b59c03",
+            "location": {
+                "area": [
+                    "India"
+                ],
+                "__CLASS__": "Adzuna::API::Response::Location",
+                "display_name": "India"
+            },
+            "__CLASS__": "Adzuna::API::Response::Job"
+        },
+        {
+            "__CLASS__": "Adzuna::API::Response::Job",
+            "location": {
+                "display_name": "India",
+                "area": [
+                    "India"
+                ],
+                "__CLASS__": "Adzuna::API::Response::Location"
+            },
+            "redirect_url": "https://www.adzuna.in/details/6006819877?utm_medium=api&utm_source=09b59c03",
+            "salary_is_predicted": "0",
+            "category": {
+                "tag": "it-jobs",
+                "label": "IT Jobs",
+                "__CLASS__": "Adzuna::API::Response::Category"
+            },
+            "id": "6006819877",
+            "created": "2026-12-16T21:31:00Z",
+            "company": {
+                "__CLASS__": "Adzuna::API::Response::Company",
+                "display_name": "Weekday AI"
+            },
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoibW9KdkROajY4UkdreHJKTDBOVkZPUSIsImkiOiI2MDA2ODE5ODc3In0.H1Ovp59GKl-E_bJthCALXgGqm702uufPz9gZ7A8Alj4",
+            "contract_time": "full_time",
+            "title": "Data Engineer",
+            "description": "       '   :   -   (  - ) Experience: 0 yrs Location: Bengaluru As a Data Engineer, you will take ownership of designing, executing, and scaling high-impact initiatives across the organization. Working closely with cross-functional engineering, product, and business teams in Bengaluru, you will leverage expertise in Spark Declarative Pipelines, Lakeflow pipelines, PySpark, SQL to deliver measurable outcomes and maintain operational excellence. Requirements   \u2022 Lead end-to-end execution and deli\u2026"
+        },
+        {
+            "__CLASS__": "Adzuna::API::Response::Job",
+            "location": {
+                "area": [
+                    "India",
+                    "Karnataka",
+                    "Bangalore",
+                    "Immedihalli"
+                ],
+                "__CLASS__": "Adzuna::API::Response::Location",
+                "display_name": "Immedihalli, Bangalore"
+            },
+            "latitude": 12.97375,
+            "contract_type": "contract",
+            "salary_is_predicted": "0",
+            "category": {
+                "__CLASS__": "Adzuna::API::Response::Category",
+                "tag": "it-jobs",
+                "label": "IT Jobs"
+            },
+            "redirect_url": "https://www.adzuna.in/details/5996474925?utm_medium=api&utm_source=09b59c03",
+            "id": "5996474925",
+            "longitude": 77.73605,
+            "created": "2026-12-10T02:55:59Z",
+            "company": {
+                "display_name": "Evnek Technologies Pvt Ltd",
+                "__CLASS__": "Adzuna::API::Response::Company"
+            },
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoibW9KdkROajY4UkdreHJKTDBOVkZPUSIsImkiOiI1OTk2NDc0OTI1In0.jNNqrfmDYe7ZgMqsvCU7MeZjbljciUFYLIsL1YRvmSI",
+            "description": "Job Title: Data Engineer Experience: 4\u201312 Years Location: Bengaluru Notice Period: Immediate joiner Job Summary We are seeking an experienced Data Engineer to design, develop, and maintain scalable, cloud-based data platforms for enterprise applications. The ideal candidate will have extensive experience with Snowflake, Databricks, dbt, Apache Spark, and Python , along with expertise in building modern Lakehouse architectures, optimizing data pipelines, and delivering high-quality data solution\u2026",
+            "title": "Data Engineer"
+        }
+    ]
+}
