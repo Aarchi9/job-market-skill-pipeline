@@ -14,3 +14,53 @@ This project builds an end-to-end ELT data pipeline that ingests live job postin
 
 ## V1 Architecture
 ![V1 Architecture](docs/architecture_v1.png)
+
+## How to Run the Extractor
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Aarchi9/job-market-skill-pipeline.git
+cd job-market-skill-pipeline
+```
+
+### 2. Set Up the Environment
+
+Create and activate a virtual environment:
+
+```bash
+python -m venv .venv
+```
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Configure API Credentials
+
+Create a `.env` file in the project root and add your Adzuna API credentials:
+
+```env
+APP_ID=your_app_id
+APP_KEY=your_app_key
+```
+
+Do not commit your actual `.env` file to GitHub.
+
+### 4. Run the Extractor
+
+Execute:
+
+```bash
+python extract/fetch_jobs.py
+```
+
+The extractor fetches job postings from the Adzuna API and saves the raw response as a timestamped JSON file inside `data/raw/`.
+
+The execution output includes:
+- Total jobs fetched
+- Number of successfully fetched pages
+- Output file path
+- Total execution time

@@ -75,7 +75,7 @@ def save_raw_jobs(jobs):
 # print("Saved to:", saved_file)
 
 start_time = time.time()
-jobs,pages_succeeded=fetch_multiple_pages("DataEngineer","in",3)
+jobs,pages_succeeded=fetch_multiple_pages("Data Engineer","in",3)
 saved_file=save_raw_jobs(jobs)
 print(saved_file)
 end_time = time.time()
